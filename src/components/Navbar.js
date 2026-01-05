@@ -28,7 +28,7 @@ const Navbar = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isHome
           ? (isScrolled ? 'bg-black/60 shadow-sm' : 'bg-transparent')
-          : (isScrolled ? 'bg-white shadow-lg' : 'bg-white/30 backdrop-blur-sm')
+          : (isScrolled ? 'bg-slate-900/95 shadow-lg' : 'bg-slate-900/80 backdrop-blur-sm')
       }`}
     >
       <div className="container mx-auto px-6">
@@ -38,7 +38,7 @@ const Navbar = () => {
             <div className="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
               <Droplet className="w-6 h-6 text-white" />
             </div>
-            <span className={`font-bold text-xl ${isHome ? 'text-white' : 'text-slate-900'}`}>
+            <span className="font-bold text-xl text-white drop-shadow-lg">
               Blood-Donation
             </span>
           </Link>
@@ -49,10 +49,10 @@ const Navbar = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-4 py-2 rounded-lg font-medium transition-all drop-shadow-md ${
                   location.pathname === link.path
-                    ? (isHome ? 'text-white bg-white/10' : 'text-red-600 bg-red-50')
-                    : (isHome ? 'text-white hover:text-red-200 hover:bg-white/5' : 'text-gray-700 hover:text-red-600 hover:bg-gray-50')
+                    ? (isHome ? 'text-white bg-white/10' : 'text-white bg-white/10')
+                    : (isHome ? 'text-white hover:text-red-200 hover:bg-white/5' : 'text-white/80 hover:text-white hover:bg-white/10')
                 }`}
               >
                 {link.name}
@@ -64,7 +64,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-4">
             <Link
               to="/register-donor"
-              className={`px-6 py-2 rounded-lg font-medium hover:scale-105 transition-all ${isHome ? 'bg-red-600 text-white' : 'bg-red-600 text-white'}`}
+              className="px-6 py-2 rounded-lg font-medium hover:scale-105 transition-all bg-gradient-to-r from-red-600 to-red-700 text-white hover:shadow-lg hover:shadow-red-500/50"
             >
               Donate Now
             </Link>
@@ -73,7 +73,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 hover:bg-gray-100 rounded-lg"
+            className={`md:hidden p-2 rounded-lg transition ${isHome ? 'text-white hover:bg-white/10' : 'text-white hover:bg-white/10'}`}
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -81,16 +81,16 @@ const Navbar = () => {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden absolute top-16 left-0 right-0 bg-white border-b shadow-lg">
+          <div className="md:hidden absolute top-16 left-0 right-0 bg-slate-900/95 border-b border-slate-700 shadow-lg">
             <div className="p-6 space-y-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`block px-4 py-2 rounded-lg font-medium transition-all ${
+                  className={`block px-4 py-2 rounded-lg font-medium transition-all drop-shadow-md ${
                     location.pathname === link.path
-                      ? 'text-red-600 bg-red-50'
-                      : 'text-gray-700 hover:text-red-600'
+                      ? 'text-white bg-white/10'
+                      : 'text-white/80 hover:text-white hover:bg-white/10'
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
@@ -99,7 +99,7 @@ const Navbar = () => {
               ))}
               <Link
                 to="/register-donor"
-                className="block w-full bg-red-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-red-700 transition-all text-center"
+                className="block w-full bg-gradient-to-r from-red-600 to-red-700 text-white px-6 py-2 rounded-lg font-medium hover:shadow-lg hover:shadow-red-500/50 transition-all text-center drop-shadow-md"
                 onClick={() => setIsOpen(false)}
               >
                 Donate Now

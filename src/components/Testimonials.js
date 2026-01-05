@@ -24,13 +24,13 @@ const Testimonials = () => {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-gradient-to-br from-slate-800 to-slate-900 border-t border-slate-700">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">
             What People Say
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-lg text-white/80 drop-shadow-md">
             Real stories from donors, patients, and partners
           </p>
         </div>
@@ -39,7 +39,7 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="bg-gray-50 rounded-2xl p-8 border border-gray-200 hover:border-red-300 transition-all duration-300"
+              className="bg-gradient-to-br from-slate-700 to-slate-800 rounded-2xl p-8 border border-slate-600 hover:border-red-500 transition-all duration-300 hover:shadow-xl hover:shadow-red-500/20"
             >
               <div className="flex mb-4">
                 {[...Array(testimonial.rating)].map((_, i) => (
@@ -50,15 +50,15 @@ const Testimonials = () => {
                 ))}
               </div>
 
-              <p className="text-gray-700 mb-6 leading-relaxed text-lg">
+              <p className="text-white/90 mb-6 leading-relaxed text-lg drop-shadow-md">
                 "{testimonial.content}"
               </p>
 
               <div>
-                <p className="font-bold text-gray-900">
+                <p className="font-bold text-white drop-shadow-lg">
                   {testimonial.name}
                 </p>
-                <p className="text-red-600 text-sm font-medium">
+                <p className="text-red-400 text-sm font-medium drop-shadow-md">
                   {testimonial.role}
                 </p>
               </div>

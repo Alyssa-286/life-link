@@ -9,7 +9,7 @@ import Footer from './Footer';
 
 const HomePage = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950">
       <Navbar />
       <div className="relative">
         <div className="relative pt-16">

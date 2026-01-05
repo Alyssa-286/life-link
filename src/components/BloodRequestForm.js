@@ -126,8 +126,8 @@ const BloodRequestForm = () => {
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
           {/* Requester Information Section */}
           <div className="border-b border-slate-600 pb-6">
-            <h2 className="text-xl font-semibold text-white mb-4">
-              Your Information
+            <h2 className="text-2xl font-black text-white mb-4 flex items-center gap-2">
+              👤 Your Information
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {/* Name */}
@@ -139,14 +139,14 @@ const BloodRequestForm = () => {
                   type="text"
                   {...register('requesterName')}
                   placeholder="Enter your full name"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.requesterName
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
                   }`}
                 />
                 {errors.requesterName && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.requesterName.message}
                   </p>
@@ -162,14 +162,14 @@ const BloodRequestForm = () => {
                   type="tel"
                   {...register('requesterPhone')}
                   placeholder="Enter your phone number"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.requesterPhone
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
                   }`}
                 />
                 {errors.requesterPhone && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.requesterPhone.message}
                   </p>
@@ -185,14 +185,14 @@ const BloodRequestForm = () => {
                   type="email"
                   {...register('requesterEmail')}
                   placeholder="Enter your email"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.requesterEmail
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
                   }`}
                 />
                 {errors.requesterEmail && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.requesterEmail.message}
                   </p>
@@ -208,14 +208,14 @@ const BloodRequestForm = () => {
                   type="text"
                   {...register('city')}
                   placeholder="Enter your city"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.city
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
                   }`}
                 />
                 {errors.city && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.city.message}
                   </p>
@@ -226,8 +226,8 @@ const BloodRequestForm = () => {
 
           {/* Blood Requirement Section */}
           <div className="border-b border-slate-600 pb-6">
-            <h2 className="text-xl font-semibold text-white mb-4">
-              Blood Requirement
+            <h2 className="text-2xl font-black text-white mb-4 flex items-center gap-2">
+              🩸 Blood Requirement
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {/* Blood Group */}
@@ -237,7 +237,7 @@ const BloodRequestForm = () => {
                 </label>
                 <select
                   {...register('bloodGroup')}
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.bloodGroup
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
@@ -251,7 +251,7 @@ const BloodRequestForm = () => {
                   ))}
                 </select>
                 {errors.bloodGroup && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.bloodGroup.message}
                   </p>
@@ -268,14 +268,14 @@ const BloodRequestForm = () => {
                   min="1"
                   max="10"
                   {...register('quantity', { valueAsNumber: true })}
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.quantity
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
                   }`}
                 />
                 {errors.quantity && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.quantity.message}
                   </p>
@@ -289,7 +289,7 @@ const BloodRequestForm = () => {
                 </label>
                 <select
                   {...register('urgency')}
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.urgency
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
@@ -302,7 +302,7 @@ const BloodRequestForm = () => {
                   ))}
                 </select>
                 {errors.urgency && (
-                  <p className="text-red-600 text-sm mt-1 flex items-center gap-1">
+                  <p className="text-red-400 text-sm mt-1 flex items-center gap-1">
                     <AlertCircle className="w-4 h-4" />
                     {errors.urgency.message}
                   </p>
@@ -313,8 +313,8 @@ const BloodRequestForm = () => {
 
           {/* Hospital Information Section */}
           <div className="border-b border-slate-600 pb-6">
-            <h2 className="text-xl font-semibold text-white mb-4">
-              Hospital Information
+            <h2 className="text-2xl font-black text-white mb-4 flex items-center gap-2">
+              🏥 Hospital Information
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {/* Hospital Name */}
@@ -326,7 +326,7 @@ const BloodRequestForm = () => {
                   type="text"
                   {...register('hospitalName')}
                   placeholder="Enter hospital name"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.hospitalName
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
@@ -343,7 +343,7 @@ const BloodRequestForm = () => {
                   type="text"
                   {...register('hospitalAddress')}
                   placeholder="Enter hospital address"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.hospitalAddress
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
@@ -360,7 +360,7 @@ const BloodRequestForm = () => {
                   {...register('medicalCondition')}
                   placeholder="Describe the medical condition (surgery, accident, etc.)"
                   rows="3"
-                  className={`w-full px-4 py-2 border rounded-lg bg-slate-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 ${
+                  className={`w-full px-4 py-2 border rounded-lg text-white placeholder-gray-400 bg-slate-700 focus:outline-none focus:ring-2 ${
                     errors.medicalCondition
                       ? 'border-red-500 focus:ring-red-500'
                       : 'border-slate-600 focus:ring-pink-500'
@@ -372,7 +372,7 @@ const BloodRequestForm = () => {
 
           {/* Urgency Alert */}
           {urgencyValue === 'Critical' && (
-            <div className="bg-red-950/50 border border-red-600 rounded-lg p-4 flex items-start gap-3">
+            <div className="bg-red-900/30 border border-red-600 rounded-lg p-4 flex items-start gap-3">
               <AlertCircle className="w-6 h-6 text-red-400 flex-shrink-0 mt-0.5" />
               <div>
                 <p className="font-semibold text-red-300">Critical Blood Needed</p>
@@ -389,7 +389,7 @@ const BloodRequestForm = () => {
             <button
               type="submit"
               disabled={submitLoading}
-              className="flex-1 bg-gradient-to-r from-pink-600 to-red-600 hover:from-pink-700 hover:to-red-700 disabled:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition flex items-center justify-center gap-2"
+              className="flex-1 bg-gradient-to-r from-pink-600 to-pink-700 hover:shadow-lg hover:shadow-pink-500/50 disabled:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition flex items-center justify-center gap-2"
             >
               {submitLoading ? (
                 <>
@@ -407,14 +407,14 @@ const BloodRequestForm = () => {
             <button
               type="reset"
               onClick={() => reset()}
-              className="bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition"
+              className="bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 px-6 rounded-lg transition border border-slate-600"
             >
               Clear
             </button>
           </div>
 
           {/* Info Box */}
-          <div className="bg-blue-950/50 border border-blue-600 rounded-lg p-4">
+          <div className="bg-blue-900/30 border border-blue-600 rounded-lg p-4">
             <p className="text-blue-200 text-sm">
               📍 Your location is being tracked to find the nearest donors. All information
               will be kept confidential and used only for this blood request.

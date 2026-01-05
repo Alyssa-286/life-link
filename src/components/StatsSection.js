@@ -63,13 +63,13 @@ const StatsSection = () => {
   };
 
   return (
-    <section className="py-20 bg-gradient-to-br from-gray-50 to-white">
+    <section className="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 border-t border-slate-700">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">
             Our Impact So Far
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-lg text-white/80 drop-shadow-md">
             Together, we're making a difference in lives across the nation
           </p>
         </div>
@@ -80,10 +80,10 @@ const StatsSection = () => {
             return (
               <div
                 key={index}
-                className="group relative bg-white rounded-2xl p-8 border border-gray-200 hover:border-red-300 transition-all duration-300 overflow-hidden hover:shadow-2xl hover:translate-y-[-8px]"
+                className="group relative bg-gradient-to-br from-slate-700 to-slate-800 rounded-2xl p-8 border border-slate-600 hover:border-red-500 transition-all duration-300 overflow-hidden hover:shadow-2xl hover:shadow-red-500/30 hover:translate-y-[-8px]"
               >
                 {/* Background glow */}
-                <div className={`absolute -right-8 -bottom-8 w-32 h-32 ${item.color} rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500`}></div>
+                <div className={`absolute -right-8 -bottom-8 w-32 h-32 ${item.color} rounded-full opacity-0 group-hover:opacity-20 transition-all duration-500`}></div>
 
                 <div className="relative z-10">
                   <div className={`w-16 h-16 ${item.color} rounded-full flex items-center justify-center mb-6`}>
@@ -91,11 +91,11 @@ const StatsSection = () => {
                   </div>
 
                   <div className="space-y-2">
-                    <p className="text-4xl md:text-5xl font-bold text-gray-900">
+                    <p className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg">
                       {formatNumber(item.value)}
                       <span className="text-2xl">+</span>
                     </p>
-                    <p className="text-gray-600 font-medium">
+                    <p className="text-white/80 font-medium drop-shadow-md">
                       {item.label}
                     </p>
                   </div>
@@ -106,10 +106,10 @@ const StatsSection = () => {
         </div>
 
         {/* Additional impact message */}
-        <div className="mt-16 bg-gradient-to-r from-red-50 to-pink-50 rounded-2xl border border-red-200 p-8 text-center">
-          <p className="text-lg text-gray-700">
-            <span className="font-bold text-red-600">2% of India's youth</span> donating regularly can solve blood shortage forever. 
-            <span className="font-bold text-red-600 ml-2">Be the change!</span>
+        <div className="mt-16 bg-gradient-to-r from-red-900/30 to-pink-900/30 rounded-2xl border border-red-600 p-8 text-center">
+          <p className="text-lg text-white drop-shadow-md">
+            <span className="font-bold text-red-300">2% of India's youth</span> donating regularly can solve blood shortage forever. 
+            <span className="font-bold text-red-300 ml-2">Be the change!</span>
           </p>
         </div>
       </div>

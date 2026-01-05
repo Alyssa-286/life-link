@@ -184,19 +184,19 @@ const DonorMap = () => {
       {/* Stats */}
       {filteredDonors.length > 0 && (
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="bg-blue-50 rounded-lg p-4">
-            <p className="text-sm text-gray-600">Total Donors Found</p>
-            <p className="text-2xl font-bold text-blue-600">{filteredDonors.length}</p>
+          <div className="bg-blue-900/30 border border-blue-600 rounded-lg p-4">
+            <p className="text-sm text-blue-300">Total Donors Found</p>
+            <p className="text-2xl font-bold text-blue-300">{filteredDonors.length}</p>
           </div>
-          <div className="bg-green-50 rounded-lg p-4">
-            <p className="text-sm text-gray-600">Available Donors</p>
-            <p className="text-2xl font-bold text-green-600">
+          <div className="bg-green-900/30 border border-green-600 rounded-lg p-4">
+            <p className="text-sm text-green-300">Available Donors</p>
+            <p className="text-2xl font-bold text-green-300">
               {filteredDonors.filter(d => d.isAvailable).length}
             </p>
           </div>
-          <div className="bg-purple-50 rounded-lg p-4">
-            <p className="text-sm text-gray-600">Search Radius</p>
-            <p className="text-2xl font-bold text-purple-600">{radiusFilter} km</p>
+          <div className="bg-purple-900/30 border border-purple-600 rounded-lg p-4">
+            <p className="text-sm text-purple-300">Search Radius</p>
+            <p className="text-2xl font-bold text-purple-300">{radiusFilter} km</p>
           </div>
         </div>
       )}
