@@ -21,3 +21,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+# secrets (added before laptop move)
+.env
+.env.*
+*.pem
+*.key
+token.json
+!.env.example
